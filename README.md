@@ -12,12 +12,12 @@ AI built this app. We scanned it with our own product. The results are below, un
 ## Try it in 10 minutes
 
 1. **[Fork this repo](https://github.com/qualityclouds/Norma-byQualityClouds-demo-repo/fork).**
-2. **Sign up at [norma.qualityclouds.com](https://norma.qualityclouds.com).** The free tier is permanent, not a trial: one certificate a month.
+2. **Sign up at [norma.qualityclouds.com](https://norma.qualityclouds.com).** The Free plan is permanent, not a trial: one repository, unlimited checks, no credit card.
 3. **Connect your fork** (GitHub or Bitbucket) and run a Full Scan. Norma detects the stack and picks the rulesets. There's no config file to write.
 4. **Open the Performance issues first.** That's the area that failed. Each finding comes with a paste-ready fix for your IDE.
-5. **Fix, re-scan, and watch the score move.** Clear enough of the findings and you earn your certificate.
+5. **Fix, re-scan, and watch the score move.**
 
-Want to look before you connect anything? Every new Norma account gets this project as a read-only demo repository, and it doesn't use up your scan quota.
+Want to look before you connect anything? Every new Norma account gets this project as a read-only demo repository.
 
 ## The score
 
@@ -102,7 +102,7 @@ Norma detected the stack and picked the rulesets automatically: JavaScript, Type
 
 ## FAQ
 
-**Is Norma free?** Yes. The free tier is permanent: one certificate a month. Paid plans are at [qualityclouds.ai/pricing/norma](https://qualityclouds.ai/pricing/norma).
+**Is Norma free?** Yes. The Free plan is permanent: one active repository, one contributor and unlimited checks. Teams is $2,388 a year and Business starts at $18,000 a year. Plans are at [qualityclouds.ai/pricing/norma](https://qualityclouds.ai/pricing/norma).
 
 **What happens to my code?** Norma deletes repository code after a scan. Quality Clouds is ISO 27001:2022 certified and SOC 2 Type II attested.
 
